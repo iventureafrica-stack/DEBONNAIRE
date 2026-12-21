@@ -1,4 +1,6 @@
 {
-  "name": "D-BONNAIRE",
-  "description": "Minimal web server placeholder for the D-BONNAIRE repository import, ready to run once application source files are provided."
+  "name": "DÉBONNAIRE — Luxury, Closer Than Ever",
+  "description": "Cinematic brand film and curated luxury destination across East and Southern Africa.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
 }
